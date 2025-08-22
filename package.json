@@ -1,0 +1,18 @@
+{
+  "name": "generatesimplestdoc",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "server.js",
+  "bin": {
+    "generatesimplestdoc": "./server.js"
+  },
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "docxtemplater": "^3.45.0",
+    "pizzip": "^3.1.7",
+    "prompt-sync": "^4.2.0"
+  }
+}
+

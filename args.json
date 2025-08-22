@@ -1,0 +1,11 @@
+{
+    "templatePath": "templates/FormatoBaseMCP.docx",
+    "outputPath": "out/{date}-{title}.docx",
+    "titulo": "Título de prueba",
+    "descripcion": "Descripción breve.",
+    "imagenes_y_anotaciones": "Imágenes y anotaciones.",
+    "anotaciones": "Anotaciones.",
+    "observaciones": "Observaciones importantes.",
+    "companias": "Lista de compañías.",
+    "notas": "Notas relevantes."
+  }
